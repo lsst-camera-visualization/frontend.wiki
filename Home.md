@@ -51,7 +51,7 @@ Help for developers is [here](https://github.com/lsst-camera-visualization/front
 # Introduction 
 
 Launch the application by pointing your browser at the appropriate URL.  For the UIUC installation go [here](http://lsst.cs.illinois.edu:8080/static/index.html).  Three boxes will open automatically:<br>
-&nbsp;&nbsp;&nbsp;&nbsp;![Image not found](https://github.com/lsst-camera-visualization/frontend/blob/development/images/Startup.jpg)
+&nbsp;&nbsp;&nbsp;&nbsp;![Image not found](https://github.com/lsst-camera-visualization/frontend-old/blob/development/images/Startup.jpg)
 
 * An image viewer (named `ffview` by default).  A default Firefly image will automatically be displayed.
 * An output box (named `ffbox` by default).  Most command results will appear here.
@@ -93,12 +93,12 @@ Terminal window settings ("anchor", "draggable", "always on top", and "Font size
 ### firefly_toolbar
 
 The Firefly toolbar is activated by clicking on the toolbar selection icon in the upper right of the viewer window.  
-&nbsp;&nbsp;![Image not found](https://github.com/lsst-camera-visualization/frontend/blob/development/images/FF_toolbar_activation.jpeg)
-![Image not found](https://github.com/lsst-camera-visualization/frontend/blob/development/images/FF_toolbar.jpeg)<br>
+&nbsp;&nbsp;![Image not found](https://github.com/lsst-camera-visualization/frontend-old/blob/development/images/FF_toolbar_activation.jpeg)
+![Image not found](https://github.com/lsst-camera-visualization/frontend-old/blob/development/images/FF_toolbar.jpeg)<br>
 The tool of interest here is the region drawing tool (See [Rectangles](Home#rectangles)).  If one draws a region, the Firefly extended toolbar is activated.  
-&nbsp;&nbsp;![Image not found](https://github.com/lsst-camera-visualization/frontend/blob/development/images/FF_secondary_toolbar.jpeg)<br>
+&nbsp;&nbsp;![Image not found](https://github.com/lsst-camera-visualization/frontend-old/blob/development/images/FF_secondary_toolbar.jpeg)<br>
 The extended toolbar contains some Firefly tools (*e.g.*, zoom to selection) and a `Choose command` button. Clicking this button pops up a list of the visualization commands that can operate on the drawn region, with  parameter entry boxes:<br>
-&nbsp;&nbsp;![Image not found](https://github.com/lsst-camera-visualization/frontend/blob/development/images/Parameter_entry_window.jpeg)
+&nbsp;&nbsp;![Image not found](https://github.com/lsst-camera-visualization/frontend-old/blob/development/images/Parameter_entry_window.jpeg)
 
 The command that will be passed to the back end is identical to one entered on the command line.  
 
@@ -212,7 +212,7 @@ _box\_id_
 # Viewers and Image Display
 
 Every viewer window has two areas.  The upper 85\%, or so, is used to display the image, while the lowest 15\% displays some viewer status and parameters:<br>
-&nbsp;&nbsp;![Image not found](https://github.com/lsst-camera-visualization/frontend/blob/development/images/Viewer_status_area.jpeg)
+&nbsp;&nbsp;![Image not found](https://github.com/lsst-camera-visualization/frontend-old/blob/development/images/Viewer_status_area.jpeg)
 
 The left half displays (from top to bottom):
 * The cursor (_x_,_y_) position, in pixels.  The lower left corner of the image is at (0,0).<br>
@@ -252,7 +252,7 @@ _image\_URL_  (optional)
 &nbsp;&nbsp;**Remark:** If this parameter is omitted, a default image will be displayed.  
 
 ##### Example Usage:
-`create_viewer viewer2 http://slac.stanford.edu/image_directory/image.jpg`
+`create_viewer viewer2 http://slac.stanford.edu/image_directory/image.fits`
 
 ===========
 
