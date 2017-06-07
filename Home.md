@@ -9,6 +9,8 @@ Help for developers is [here](https://github.com/lsst-camera-visualization/front
 + [User Input](#user-input)
   + [terminal window](#terminal_window)
   + [Firefly toolbar](#firefly_toolbar)
++ [Program Parameters](#program-parameters)  
+  + [set_setting](#set_setting)
 + [Information Boxes](#information-boxes)  
   + [clear_box](#clear_box)
   + [create_box](#create_box)
@@ -101,6 +103,33 @@ The extended toolbar contains some Firefly tools (*e.g.*, zoom to selection) and
 &nbsp;&nbsp;![Image not found](https://github.com/lsst-camera-visualization/frontend-old/blob/development/images/Parameter_entry_window.jpeg)
 
 The command that will be passed to the back end is identical to one entered on the command line.  
+
+***************************************
+
+# Program Parameters
+
+## set_setting
+Assigns a value to a keyword.  This may be used to control program operation. <br>
+
+### Implemented keywords:
+&nbsp;&nbsp;`imageRepo`:&nbsp;&nbsp;The directory that contains images displayed by the [update_viewer commands](#update_viewer-commands).
+
+##### Syntax:
+&nbsp;&nbsp;`set_setting keyword value`
+
+##### Parameters:
+_keyword_  
+&nbsp;**Type:** String  
+&nbsp;&nbsp;**Description:** The name of the parameter to set.  
+
+_value_  
+&nbsp;**Type:** String  
+&nbsp;&nbsp;**Description:** The value to associate with the keyword.  If this parameter is omitted, the value is not changed.  
+
+##### Example Usage:
+&nbsp;&nbsp;`set_setting imageRepo /mnt/ramdisk/`
+
+
 
 ***************************************
 
@@ -308,7 +337,7 @@ _image\_URI_
 
 ***************************************
 
-# update_viewer-commands
+# update_viewer commands
 
 The visualization can periodically query the image server for new images at an interval the user's control.  When it is running, the displayed image will change every time a new image arrives, provided the interval has elapsed.  When it is paused, the image display is not updated, but the `Update Viewer` status (see [Viewers and image display](#viewers-and-image-display)) shows the availability of a new image.
 
