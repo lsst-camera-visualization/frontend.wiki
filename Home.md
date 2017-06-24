@@ -686,7 +686,7 @@ _log_ (optional)
 
 ## graph_noise
 
-Make a histogram of pixel noise (square root of the second moment) in the 48 (three per amplifier) overscan regions of a CCD.
+Make a histogram of pixel noise (square root of the second moment) in the 64 (three overscan regions and one data region per amplifier) region of a CCD.
 `graph` is implemented using a FireFly function, so the histogram appears in a FireFly window, not a user-created box.
 
 ##### Syntax:
